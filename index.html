@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mano ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffd3e1);
+color:white;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+}
+
+h1{
+font-family:"Great Vibes",cursive;
+font-size:70px;
+margin-bottom:20px;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+p{
+max-width:800px;
+line-height:1.9;
+font-size:18px;
+margin:15px 0;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff4f81;
+font-weight:bold;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:30px;
+}
+
+.gallery img{
+width:260px;
+height:360px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.card{
+background:rgba(255,255,255,.18);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:25px;
+max-width:900px;
+}
+
+#timer{
+font-size:22px;
+margin-top:15px;
+font-weight:bold;
+}
+
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 8s linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+opacity:0;
+}
+to{
+transform:translateY(-100px);
+opacity:1;
+}
+}
+
+.fade{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+ul{
+text-align:left;
+max-width:500px;
+font-size:18px;
+line-height:2;
+}
+</style>
+
+</head>
+
+<body>
+
+<section>
+
+<h1>For Mano ❤️</h1>
+
+<p>
+Every love story is beautiful,
+but ours is my favorite.
+</p>
+
+<div id="timer"></div>
+
+<button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+Open My Heart ❤️
+</button>
+
+</section>
+
+<section id="gallery">
+
+<div class="card fade">
+
+<h2>My Favorite Person 📸</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card fade">
+
+<h2>My Letter To You 💌</h2>
+
+<p>
+
+My Dearest Mano,
+
+<br><br>
+
+Writing this makes me emotional because I never imagined someone could mean so much to me.
+
+Ever since 9 January, my life has felt brighter, happier, and more complete.
+
+You have made me smile in ways I never thought possible. Even on ordinary days, you somehow make everything feel special.
+
+You are my peace. The calm that people spend their whole lives searching for. Being with you feels like home.
+
+Every time I hear <b>Bairan</b>, I think about you. It reminds me of us and every beautiful memory we've made together.
+
+Thank you for believing in me, for your kindness, your patience, and for loving me the way you do.
+
+You inspire me every single day to become a better person.
+
+If I had a million chances to choose again...
+
+I'd still choose you.
+
+Again.
+
+And again.
+
+Every single time.
+
+I don't know what tomorrow holds, but I know one thing with complete certainty—
+
+I want you beside me.
+
+I love you more than words could ever explain.
+
+Forever yours,
+
+❤️ Hassan
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card fade">
+
+<h2>10 Reasons I Love You ❤️</h2>
+
+<ul>
+
+<li>Your beautiful smile.</li>
+<li>You make me feel at peace.</li>
+<li>You always make me laugh.</li>
+<li>Your kindness amazes me.</li>
+<li>You're my favorite notification.</li>
+<li>You inspire me every day.</li>
+<li>You make ordinary moments unforgettable.</li>
+<li>You believe in me.</li>
+<li>You make my world brighter.</li>
+<li>I simply love you for being you.</li>
+
+</ul>
+
+<br>
+
+<button onclick="window.open('https://www.youtube.com/results?search_query=Bairan','_blank')">
+🎵 Play Bairan
+</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h1>One Last Thing...</h1>
+
+<p style="font-size:26px;max-width:700px;">
+
+Every second with you has become one of my favorite memories.
+
+Thank you for choosing me.
+
+I promise I'll never stop choosing you.
+
+❤️
+
+<br><br>
+
+<b>I love you, Mano.</b>
+
+<br>
+
+— Hassan
+
+</p>
+
+</section>
+
+<script>
+
+const start=new Date("2026-01-09");
+
+function update(){
+
+const now=new Date();
+
+const diff=now-start;
+
+const days=Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("timer").innerHTML=
+"❤️ Together for <b>"+days+"</b> beautiful days ❤️";
+
+}
+
+update();
+
+setInterval(update,60000);
+
+setInterval(()=>{
+
+const h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML=["❤️","💕","💖","💘"][Math.floor(Math.random()*4)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.fontSize=(15+Math.random()*25)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),8000);
+
+},300);
+
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".fade").forEach(e=>observer.observe(e));
+
+</script>
+
+</body>
+</html>
